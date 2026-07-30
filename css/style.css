@@ -1,0 +1,73 @@
+@charset "utf-8";
+/* CSS Document */
+
+.navbar {
+	background-color: lightgray;
+	}
+.collapse{
+	text-align: left;
+	}
+#hero{
+	padding: 300px;
+	}
+h2{
+	font-size: 50px;
+	}
+#hero p{
+	color: grey;
+	text-align: justify;
+	}
+#hero .col-6{
+	align-content: center;
+	}
+#hero .btn{
+	background-color: black;
+	color: white;
+	}
+.btn a{
+	color: white;
+	}
+#experience{
+	padding: 300px;
+	background-color: lightgray;
+	}
+#experience p{
+	color: dimgray;
+	text-align: justify;
+	}
+#experience .btn{
+	background-color: white;
+	}
+#experience .col-6{
+	align-content: center;
+	}
+#models{
+	padding: 300px;
+	}
+#models h2, p{
+	text-align: center;
+	}
+footer{
+	padding: 20px;
+	background-color: black;
+	}
+footer p{
+	color: white;
+	}
+#tabs{
+	padding: 300px;
+	background-color: grey;
+	}
+#acordion{
+	padding: 300px;
+	}
+#acordion h2{
+	text-align: center;
+	}
+.accordion-button{
+	background-color: lightgrey;
+	}
+#prodyser{
+	text-align: center;
+	padding: 300px;
+	}
